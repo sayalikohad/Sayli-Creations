@@ -1,16 +1,52 @@
-# React + Vite
+# Sayli Creations
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The Sayli Creations website is a React storefront for exploring home decor, gifting, corporate gifts, and wedding collections.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Responsive pages for Home, About, Home Decor, Gifting, Corporate, and Weddings
+- Shared product listings and reusable page layouts
+- Client-side routing with React Router
+- Local image assets and responsive styling
 
-## React Compiler
+## Tech stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19
+- Vite
+- Tailwind CSS
+- React Router
+- Framer Motion
+- Swiper
 
-## Expanding the ESLint configuration
+## Getting started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Requires Node.js and npm.
+
+```bash
+npm install
+npm run dev
+```
+
+Vite prints the local development URL in the terminal.
+
+## Available scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the development server |
+| `npm run build` | Create a production build in `dist/` |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Run ESLint |
+
+## Main pages
+
+| Page | Route |
+| --- | --- |
+| Home | `/` |
+| About | `/about` |
+| Home Decor | `/home-decor` |
+| Gifting | `/gifting` |
+| Corporate | `/corporate` |
+| Weddings | `/weddings` |
+
+Some additional navigation routes currently display placeholder pages.
