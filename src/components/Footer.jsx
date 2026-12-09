@@ -47,9 +47,9 @@ const menuLinks = [
 
 const policyLinks = [
   {
-    title: "Terms & Conditions",
-    path: "/terms-and-conditions",
-  },
+  title: "Terms & Conditions",
+  path: "/terms-conditions",
+},
   {
     title: "Shipping Policy",
     path: "/shipping-policy",
@@ -58,9 +58,8 @@ const policyLinks = [
     title: "Return Policy",
     path: "/return-policy",
   },
-  {
-    title: "Refund & Cancellation Policy",
-    path: "/refund-and-cancellation-policy",
+  { title: "Refund & Cancellation Policy", 
+    path: "/refund-cancellation-policy" 
   },
   {
     title: "Privacy Policy",

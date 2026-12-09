@@ -20,6 +20,12 @@ import HomeDecorPage from "./pages/HomeDecorPage.jsx";
 import GiftingPage from "./pages/GiftingPage.jsx";
 import CorporatePage from "./pages/CorporatePage.jsx";
 import WeddingsPage from "./pages/WeddingsPage.jsx";
+import TermsConditionsPage from "./pages/TermsConditionsPage";
+import ShippingPolicyPage from "./pages/ShippingPolicyPage";
+import ReturnPolicyPage from "./pages/ReturnPolicyPage";
+import RefundCancellationPolicyPage from "./pages/RefundCancellationPolicyPage";
+import PrivacyPolicyPage from "./pages/PrivacyPolicyPage";
+import ContactPage from "./pages/ContactPage";
 
 // Components
 import Footer from "./components/Footer.jsx";
@@ -170,13 +176,8 @@ export default function App() {
               />
 
               {/* Contact Us */}
-
-              <Route
-                path="/contact"
-                element={
-                  <PlaceholderPage title="Contact Us" />
-                }
-              />
+<Route path="/contact" element={<ContactPage />} />
+<Route path="/contact-us" element={<ContactPage />} />
 
               <Route
                 path="/contact-us"
@@ -215,47 +216,35 @@ export default function App() {
               {/* Terms and Conditions */}
 
               <Route
-                path="/terms-and-conditions"
-                element={
-                  <PlaceholderPage title="Terms & Conditions" />
-                }
-              />
+  path="/terms-conditions"
+  element={<TermsConditionsPage />}
+/>
 
               {/* Shipping Policy */}
 
-              <Route
-                path="/shipping-policy"
-                element={
-                  <PlaceholderPage title="Shipping Policy" />
-                }
-              />
+{/* Shipping Policy */}
+<Route
+  path="/shipping-policy"
+  element={<ShippingPolicyPage />}
+/>
 
               {/* Return Policy */}
+<Route
+  path="/return-policy"
+  element={<ReturnPolicyPage />}
+/>
 
-              <Route
-                path="/return-policy"
-                element={
-                  <PlaceholderPage title="Return Policy" />
-                }
-              />
+              {/* Refund & Cancellation Policy */}
+<Route
+  path="/refund-cancellation-policy"
+  element={<RefundCancellationPolicyPage />}
+/>
 
-              {/* Refund and Cancellation Policy */}
-
-              <Route
-                path="/refund-and-cancellation-policy"
-                element={
-                  <PlaceholderPage title="Refund & Cancellation Policy" />
-                }
-              />
-
-              {/* Privacy Policy */}
-
-              <Route
-                path="/privacy-policy"
-                element={
-                  <PlaceholderPage title="Privacy Policy" />
-                }
-              />
+            {/* Privacy Policy */}
+<Route
+  path="/privacy-policy"
+  element={<PrivacyPolicyPage />}
+/>
 
               {/* 404 Page */}
 

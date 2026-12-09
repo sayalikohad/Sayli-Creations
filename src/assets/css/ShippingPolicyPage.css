@@ -1,0 +1,135 @@
+.sp-page {
+  background: #fff;
+  font-family: "Montserrat", sans-serif;
+}
+
+/* Hero */
+.sp-hero {
+  background: #f5f4ef;
+  text-align: center;
+  padding: 70px 20px 75px;
+}
+
+.sp-eyebrow {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  color: #8a8a3c;
+  margin-bottom: 22px;
+}
+
+.sp-hero h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 56px;
+  font-weight: 500;
+  color: #1f5a3a;
+  margin: 0 0 28px;
+  line-height: 1.15;
+}
+
+.sp-divider {
+  position: relative;
+  width: 180px;
+  height: 1px;
+  background: #cfc9b4;
+  margin: 0 auto 28px;
+}
+
+.sp-divider span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 9px;
+  height: 9px;
+  background: #b8a05a;
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.sp-hero p {
+  font-size: 15px;
+  color: #8a5a45;
+  margin: 0;
+}
+
+/* Content */
+.sp-container {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 70px 20px 90px;
+}
+
+.sp-intro {
+  padding-bottom: 38px;
+  border-bottom: 1px solid #e4e2da;
+}
+
+.sp-intro h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 28px;
+  font-weight: 500;
+  color: #1f5a3a;
+  margin: 0 0 18px;
+}
+
+.sp-intro p {
+  font-size: 15px;
+  line-height: 1.9;
+  color: #8a5a45;
+  margin: 0;
+}
+
+.sp-section {
+  display: flex;
+  gap: 38px;
+  padding: 38px 0;
+  border-bottom: 1px solid #e4e2da;
+}
+
+.sp-section:last-child {
+  border-bottom: none;
+}
+
+.sp-number {
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #f1f0e8;
+  color: #1f5a3a;
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sp-body {
+  flex: 1;
+}
+
+.sp-body h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 24px;
+  font-weight: 500;
+  color: #1f5a3a;
+  margin: 8px 0 18px;
+}
+
+.sp-body p {
+  font-size: 15px;
+  line-height: 1.85;
+  color: #8a5a45;
+  margin: 0 0 10px;
+  padding-left: 24px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .sp-hero { padding: 50px 16px 55px; }
+  .sp-hero h1 { font-size: 36px; }
+  .sp-section { gap: 16px; padding: 28px 0; }
+  .sp-number { flex: 0 0 40px; width: 40px; height: 40px; font-size: 12px; }
+  .sp-body h3 { font-size: 20px; }
+  .sp-body p { padding-left: 0; font-size: 14px; }
+}

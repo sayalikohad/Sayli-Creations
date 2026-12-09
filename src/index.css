@@ -4796,3 +4796,89 @@ a.footer-social-icon:hover {
     padding-bottom: 50px;
   }
 }
+
+/* =========================================
+   COMPACT HEADER (paste at the very end)
+========================================= */
+
+:root {
+  --header-h: 88px; /* header ki height, yahi se control hoga */
+}
+
+/* Header size */
+.inner-header-container {
+  min-height: var(--header-h);
+  padding: 8px 24px;
+  gap: 40px;
+}
+
+.inner-header-logo img {
+  width: 150px;
+  border-radius: 12px;
+}
+
+.inner-desktop-nav {
+  gap: 36px;
+}
+
+.inner-nav-link {
+  font-size: 22px;
+}
+
+/* Banner overlap = header height (sab pages ke liye) */
+.inner-header {
+  margin-bottom: calc(-1 * var(--header-h));
+}
+
+.about-page-hero {
+  padding-top: var(--header-h);
+}
+
+.inner-page-layout:has(.home-decor-page),
+.inner-page-layout:has(.gifting-page),
+.inner-page-layout:has(.corporate-page),
+.inner-page-layout:has(.weddings-page) {
+  --decor-header-overlap: var(--header-h);
+  --gifting-header-overlap: var(--header-h);
+  --corporate-header-overlap: var(--header-h);
+  --weddings-header-overlap: var(--header-h);
+}
+
+/* Laptop */
+@media (max-width: 1440px) {
+  :root { --header-h: 76px; }
+
+  .inner-header-logo img { width: 125px; border-radius: 10px; }
+  .inner-desktop-nav { gap: 28px; }
+  .inner-nav-link { font-size: 17px; }
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  :root { --header-h: 70px; }
+
+  .inner-header-container { padding: 8px 5%; }
+  .inner-header-logo img { width: 115px; }
+
+  /* tablet par About banner me overlap nahi chahiye */
+  .inner-header { margin-bottom: 0; }
+  .about-page-hero { padding-top: 0; }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  :root { --header-h: 64px; }
+
+  .inner-header-container { padding: 8px 20px; }
+  .inner-header-logo img { width: 100px; border-radius: 9px; }
+
+  .inner-page-layout:has(.home-decor-page),
+  .inner-page-layout:has(.gifting-page),
+  .inner-page-layout:has(.corporate-page),
+  .inner-page-layout:has(.weddings-page) {
+    --decor-header-overlap: 0px;
+    --gifting-header-overlap: 0px;
+    --corporate-header-overlap: 0px;
+    --weddings-header-overlap: 0px;
+  }
+}
