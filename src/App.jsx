@@ -26,6 +26,8 @@ import ReturnPolicyPage from "./pages/ReturnPolicyPage";
 import RefundCancellationPolicyPage from "./pages/RefundCancellationPolicyPage";
 import PrivacyPolicyPage from "./pages/PrivacyPolicyPage";
 import ContactPage from "./pages/ContactPage";
+import ScrollAnimations from "./components/ScrollAnimations";
+
 
 // Components
 import Footer from "./components/Footer.jsx";
@@ -85,6 +87,7 @@ export default function App() {
     <BrowserRouter>
 
       <ScrollToTop />
+      <ScrollAnimations />
 
       <div className="min-h-screen flex flex-col">
 

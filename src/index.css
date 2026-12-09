@@ -4882,3 +4882,120 @@ a.footer-social-icon:hover {
     --weddings-header-overlap: 0px;
   }
 }
+
+/* =========================================
+   SCROLL ANIMATIONS
+========================================= */
+
+body {
+  overflow-x: clip; /* side slide se horizontal scroll na aaye */
+}
+
+.reveal {
+  opacity: 0;
+}
+
+.reveal.in-view {
+  animation-name: revealUp;
+  animation-duration: 0.9s;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  animation-fill-mode: both;
+  animation-delay: var(--reveal-delay, 0ms);
+}
+
+.reveal-left.in-view  { animation-name: revealLeft; }
+.reveal-right.in-view { animation-name: revealRight; }
+.reveal-zoom.in-view  { animation-name: revealZoom; }
+
+/* Animation khatam hone ke baad hover effects normal chalein */
+.reveal.reveal-done {
+  opacity: 1;
+  animation: none;
+}
+
+@keyframes revealUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to   { opacity: 1; transform: none; }
+}
+@keyframes revealLeft {
+  from { opacity: 0; transform: translateX(-60px); }
+  to   { opacity: 1; transform: none; }
+}
+@keyframes revealRight {
+  from { opacity: 0; transform: translateX(60px); }
+  to   { opacity: 1; transform: none; }
+}
+@keyframes revealZoom {
+  from { opacity: 0; transform: scale(0.92); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* Page change fade */
+.inner-page-layout > :not(.inner-header) {
+  animation: pageFade 0.6s ease both;
+}
+@keyframes pageFade {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* Nav hover underline */
+.inner-nav-link {
+  position: relative;
+}
+.inner-nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 2px;
+  background: #205b3b;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+.inner-nav-link:hover::after,
+.inner-nav-link.active::after {
+  transform: scaleX(1);
+}
+
+/* Card hover lift */
+.decor-product-card {
+  transition: box-shadow 0.4s ease, transform 0.4s ease;
+}
+.decor-product-card:hover {
+  transform: translateY(-6px);
+}
+
+.collection-card,
+.service-card,
+.gifting-feature-card {
+  transition: transform 0.35s ease;
+}
+.collection-card:hover,
+.service-card:hover,
+.gifting-feature-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Button lift */
+.category-button:hover,
+.about-button:hover,
+.service-button:hover,
+.collection-see-more:hover,
+.about-story-button:hover {
+  transform: translateY(-2px);
+}
+
+/* Reduced motion: sab band */
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .reveal.in-view {
+    opacity: 1;
+    animation: none !important;
+  }
+  .inner-page-layout > :not(.inner-header) {
+    animation: none;
+  }
+}
