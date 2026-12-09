@@ -23,11 +23,9 @@ import footerLogo from "../assets/images/footer-logo.webp";
 ========================================= */
 
 const companyLinks = [
+  { title: "Home", path: "/" },
   { title: "About us", path: "/about" },
   { title: "Contact us", path: "/contact" },
-  { title: "Blog", path: "/blog" },
-  { title: "Media", path: "/media" },
-  { title: "Franchise Enquiry", path: "/franchise-enquiry" },
 ];
 
 /* =========================================
